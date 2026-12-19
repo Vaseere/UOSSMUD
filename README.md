@@ -27,7 +27,7 @@ Once the package is installed, run the following command to install the map file
 
 Inside UOSSMUD, type the following command to adjust your screen width to 999 to ensure proper map movement while in game:
 
-`width 999`
+`width 999 centering off`
 
 <br>
 
